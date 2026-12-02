@@ -1,0 +1,12 @@
+# secrets and local state never go into git
+.env
+*.env
+secrets/
+*.pem
+*.key
+auth.json
+node_modules/
+__pycache__/
+*.pyc
+build/
+dist/
